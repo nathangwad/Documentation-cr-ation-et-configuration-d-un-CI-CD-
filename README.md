@@ -88,7 +88,7 @@ Dans votre projet sur VS Code, vous allez créer la structure qui va accueillir 
   3:    Dans ce dossier workflows, créez un fichier nommé deploy.yml.
 
 Copiez et collez le code de configuration suivant dans votre fichier deploy.yml :
-
+```
 name: Deploy permanent AWS EC2 instance
 
 on:
@@ -114,7 +114,7 @@ jobs:
         EXCLUDE: "/.git/, /.github/"
         # Arguments Rsync permettant une synchronisation propre et la suppression des anciens fichiers obsolètes
         ARGS: "-rlptgoDcv --delete"
-
+````
 ## Étape Optionnelle : Authentification Git sur le Serveur (PAT)
 
 Note : Grâce au protocole Rsync configuré ci-dessus, les fichiers de votre ordinateur sont directement poussés vers Apache. Cloner le projet sur la VM n'est pas obligatoire pour le fonctionnement du site, mais reste très utile pour déboguer.
